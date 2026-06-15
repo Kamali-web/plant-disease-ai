@@ -1,0 +1,16 @@
+node_modules
+.next
+.env
+.venv
+__pycache__
+*.pyc
+.appdata
+.localappdata
+.npm-cache
+.pnpm-home
+.pnpm-store
+.tmp
+.xdg-cache
+.xdg-data
+Dockerfile
+docker-compose.yml

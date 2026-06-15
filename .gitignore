@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+build/
+.env
+.venv/
+__pycache__/
+*.pyc
+.appdata/
+.localappdata/
+.npm-cache/
+.pnpm-home/
+.pnpm-store/
+.tmp/
+.xdg-cache/
+.xdg-data/
